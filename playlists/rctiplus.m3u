@@ -1,22 +1,22 @@
 #EXTM3U
-# Generated: 2026-11-29 14:50:55
+# Generated: 2026-11-29 23:34:49
 
 #EXTINF:-1 tvg-id="RCTI" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1795974654-c72705c5788fac042d0b19a32696b8bb-0-aba67e4a03dd5d3f4c2300137a963645
+https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796006088-4c58e7aaf4db94a7df0b0f17e97fe446-0-ce382251c685b246c74cbec05814f730
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1795974654-79f948e7ecc8f72eb70fcb409c466bcb-0-b0070228323ca379c95dcb080d7f2305
+https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1796006088-a03b29caa18abbbfd2cd18e48fb7e6be-0-3633d3a50f2579993c6eb21c00259ccb
 
 #EXTINF:-1 tvg-id="GTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1795974655-a2edf04aa3392feae7b80c21c86b0892-0-b0d030cb72b51a758050ed22c101bc36
+https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796006089-5ef8009afb196d280c6a721022d3c3f4-0-af941143e616ab52fcb4c5d5783dc5c4
 
 #EXTINF:-1 tvg-id="iNews" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1795974655-48180a251d5a1b0dfe295aaa76a850b3-0-010e8dc83b14e4788b331ab4fdc8f38a
+https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796006089-6ad514676db71de9f40da6146d5ca01f-0-7267b7c190a9434379cc28aa70e94934
