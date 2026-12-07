@@ -1,22 +1,17 @@
 #EXTM3U
-# Generated: 2026-12-07 05:32:19
-
-#EXTINF:-1 tvg-id="RCTI" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
-#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796632338-95cfa215c6bc9d0223056761041be285-0-0ee83bdea1ddc814539613849a12b90f
+# Generated: 2026-12-07 18:01:14
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796657538~hmac=ccbf78a9b954f8c02b5c399d87f905ad4f5052dec08b76322d123dc2bc65de50
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796702474~hmac=f810e3e182e0de32587b1f568c3a134905c467da1c00f02a39e11cd5f6800edc
 
 #EXTINF:-1 tvg-id="GTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796632338-5638ed2d68849c15ecbb2f6c77bc9521-0-42036d08236debc814effd5ca381e098
+https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796677274-476d9325d73bb8642ff05ec3a1b3b1c9-0-06ce6ca6e42a98cec5c9af5f0aeb7be2
 
 #EXTINF:-1 tvg-id="iNews" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796632339-1c8290637d449df9db976fba7a6ce99f-0-9d72e80911f6a0891d0b831593c59dc5
+https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796677274-44dc5e891ce06833b2a0a889f99b0859-0-1032f80518b8a61f5a55f9af189087ad
