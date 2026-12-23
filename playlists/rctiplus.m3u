@@ -1,22 +1,22 @@
 #EXTM3U
-# Generated: 2026-12-23 04:16:01
+# Generated: 2026-12-23 12:56:31
 
 #EXTINF:-1 tvg-id="RCTI" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798035360~hmac=63d1351ed213386aadffe9117f8a979417201c5262fc68e79740fc1fb7dc5ff0
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798066590~hmac=d305930aa09ed7c083366d35f3a10a431817a88fe27ffb4ece0f9bd414c8a6ef
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798035360~hmac=540b90df3e3e9632e3f94de8af855728ee1f5fdf0cce80dd9205a09473afb9c4
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798066590~hmac=f13bbff1f0176394ef2440f20623bf2609bd72ffaf4c391fef604bbb5fc3d94b
 
 #EXTINF:-1 tvg-id="GTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798035360~hmac=38a3dcfee4eaf355859f70ec177990ce66264cffc30e67183e09de8a063fedae
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798066590~hmac=fa402a113b54cdda874d4ce89ea0a92d1bf840867dbb5b07992e569e2909739a
 
 #EXTINF:-1 tvg-id="iNews" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798035361~hmac=f8884179f1773cb0e1a7999353b37c232810ad3f06b83e46e868a2be4e5a0afc
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798066591~hmac=b24aff55bd0db22ed369f498198fea76d1a484716ec3541ea570db591632c39c
